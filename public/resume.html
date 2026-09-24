@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shivani Panchal - Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --link: #2563eb;
+      --border: #cbd5e1;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      background: #f8fafc;
+      padding: 2rem;
+      line-height: 1.5;
+    }
+    .resume-container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 2.5rem 3rem;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      border-radius: 8px;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 1.2rem;
+    }
+    .name {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+    .role {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-top: 0.2rem;
+    }
+    .contact {
+      font-size: 0.9rem;
+      color: var(--text);
+      margin-top: 0.4rem;
+    }
+    .socials {
+      font-size: 0.9rem;
+      margin-top: 0.2rem;
+    }
+    .socials a {
+      color: var(--link);
+      text-decoration: none;
+    }
+    .socials a:hover {
+      text-decoration: underline;
+    }
+    .section-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      border-bottom: 1.5px solid var(--border);
+      padding-bottom: 0.2rem;
+      margin-top: 1.2rem;
+      margin-bottom: 0.6rem;
+    }
+    .summary {
+      font-size: 0.92rem;
+      text-align: justify;
+      color: var(--text);
+    }
+    .skills-list {
+      font-size: 0.92rem;
+    }
+    .skill-item {
+      margin-bottom: 0.3rem;
+    }
+    .skill-item strong {
+      color: var(--text);
+    }
+    .project-card {
+      margin-bottom: 0.8rem;
+    }
+    .project-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .tech-stack {
+      font-size: 0.85rem;
+      font-style: italic;
+      color: var(--muted);
+    }
+    .project-links {
+      font-size: 0.85rem;
+      color: var(--link);
+    }
+    .project-links a {
+      color: var(--link);
+      text-decoration: none;
+    }
+    .project-links a:hover {
+      text-decoration: underline;
+    }
+    .bullets {
+      list-style-type: disc;
+      margin-left: 1.2rem;
+      margin-top: 0.3rem;
+      font-size: 0.9rem;
+    }
+    .bullets li {
+      margin-bottom: 0.2rem;
+    }
+    .edu-item {
+      margin-bottom: 0.6rem;
+    }
+    .edu-title {
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+    .edu-sub {
+      font-size: 0.88rem;
+      color: var(--muted);
+      font-style: italic;
+    }
+    .cert-text, .lang-text {
+      font-size: 0.92rem;
+    }
+    .actions-bar {
+      max-width: 800px;
+      margin: 0 auto 1.5rem auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .btn {
+      padding: 0.6rem 1.2rem;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .btn-secondary {
+      background: #475569;
+    }
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+      .actions-bar {
+        display: none;
+      }
+      .resume-container {
+        box-shadow: none;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="actions-bar">
+    <a href="/" class="btn btn-secondary">← Back to Portfolio</a>
+    <div>
+      <button onclick="window.print()" class="btn">🖨️ Print / Save as PDF</button>
+      <a href="/profilo/resume.pdf" download="Shivani_Panchal_Resume.pdf" class="btn" style="margin-left: 0.5rem;">📥 Download PDF</a>
+    </div>
+  </div>
+
+  <div class="resume-container">
+    <div class="header">
+      <h1 class="name">Shivani Panchal</h1>
+      <div class="role">MERN Stack Developer</div>
+      <div class="contact">
+        Nagda, Madhya Pradesh, India | 7354074656 | shivanipanchal1508@gmail.com
+      </div>
+      <div class="socials">
+        <a href="https://github.com/shivani-1508444" target="_blank">github.com/shivani-1508444</a> | 
+        <a href="https://linkedin.com/in/shivani1508" target="_blank">linkedin.com/in/shivani1508</a>
+      </div>
+    </div>
+
+    <div class="section-title">Professional Summary</div>
+    <p class="summary">
+      Motivated MERN Stack Developer skilled in MongoDB, Express.js, React.js, and Node.js, with a strong foundation in HTML, CSS, and JavaScript. Experienced in building responsive, user-friendly web applications using Bootstrap and Tailwind CSS, and passionate about developing full-stack solutions. Currently in the final year of a B.Tech in Computer Science, with a strong passion for learning new technologies and applying technical knowledge to real-world projects.
+    </p>
+
+    <div class="section-title">Technical Skills</div>
+    <div class="skills-list">
+      <div class="skill-item"><strong>Languages & Core:</strong> HTML5, CSS3, JavaScript</div>
+      <div class="skill-item"><strong>Frontend:</strong> React.js, Bootstrap, Tailwind CSS, Responsive Web Design</div>
+      <div class="skill-item"><strong>Backend:</strong> Node.js, Express.js, REST APIs, JWT Authentication, Socket.IO</div>
+      <div class="skill-item"><strong>Database:</strong> MongoDB</div>
+      <div class="skill-item"><strong>Tools:</strong> Git & GitHub, VS Code</div>
+      <div class="skill-item"><strong>Soft Skills:</strong> Problem Solving, Team Collaboration, Communication Skills, Adaptability, Quick Learning</div>
+    </div>
+
+    <div class="section-title">Projects</div>
+
+    <div class="project-card">
+      <div class="project-title">RailSmart – AI-Powered Train Booking System</div>
+      <div class="tech-stack">Tech Stack: MERN (MongoDB, Express.js, React.js, Node.js), JWT, REST APIs, Socket.IO</div>
+      <div class="project-links">
+        GitHub: <a href="https://github.com/shivani-1508444/RailSmart-AI-Railway-System" target="_blank">github.com/shivani-1508444/RailSmart-AI-Railway-System</a> | 
+        Live: <a href="https://rail-smart-ai-railway-system.vercel.app" target="_blank">rail-smart-ai-railway-system.vercel.app</a>
+      </div>
+      <ul class="bullets">
+        <li>Built an IRCTC-style railway booking platform with 9 pages and 11 database models covering search, booking, PNR, live status, and dashboard modules.</li>
+        <li>Added 11+ AI-powered features including an AI RailBot assistant and waitlist prediction on top of the core booking system.</li>
+        <li>Implemented JWT authentication, MongoDB data storage, REST APIs, and Socket.IO for secure, real-time application functionality.</li>
+      </ul>
+    </div>
+
+    <div class="project-card">
+      <div class="project-title">Smart Resume Analyzer</div>
+      <div class="tech-stack">Tech Stack: React.js, JavaScript, CSS, LocalStorage</div>
+      <div class="project-links">
+        GitHub: <a href="https://github.com/shivani-1508444/smart-resume-analyzer" target="_blank">github.com/shivani-1508444/smart-resume-analyzer</a>
+      </div>
+      <ul class="bullets">
+        <li>Developed a 4-page smart Resume Analyzer with ATS score generation, resume preview, skill analysis, missing-skill detection, and personalized improvement suggestions.</li>
+        <li>Implemented user authentication and local-storage-based data management using React.js.</li>
+      </ul>
+    </div>
+
+    <div class="project-card">
+      <div class="project-title">Simhastha Website (Team Project)</div>
+      <div class="tech-stack">Tech Stack: React.js, Bootstrap, CSS</div>
+      <div class="project-links">
+        GitHub: <a href="https://github.com/shivani-1508444/simhastha-website" target="_blank">github.com/shivani-1508444/simhastha-website</a> | 
+        Live: <a href="https://singhasth2028.vercel.app" target="_blank">singhasth2028.vercel.app</a>
+      </div>
+      <ul class="bullets">
+        <li>Developed a 10-page responsive e-commerce website based on the Ujjain Simhastha Mahakumbh theme.</li>
+        <li>Built product listing, filtering, and cart functionality.</li>
+      </ul>
+    </div>
+
+    <div class="project-card">
+      <div class="project-title">Online Code Compiler (Duo Project)</div>
+      <div class="tech-stack">Tech Stack: HTML, CSS, JavaScript, Python, Dart</div>
+      <div class="project-links">
+        GitHub: <a href="https://github.com/shivani-1508444/code-complier" target="_blank">github.com/shivani-1508444/code-complier</a>
+      </div>
+      <ul class="bullets">
+        <li>Built a multi-language platform (HTML, CSS, JavaScript, Python, Dart) for writing and running code with instant output.</li>
+        <li>Integrated Image-to-Text OCR and Voice-to-Text conversion with a responsive, user-friendly interface.</li>
+      </ul>
+    </div>
+
+    <div class="section-title">Education</div>
+    <div class="edu-item">
+      <div class="edu-title">B.Tech in Computer Science (Pursuing)</div>
+      <div class="edu-sub">Shri Guru Sandipani Institute of Science & Technology, Ujjain (RGPV University) | 2023 – Present</div>
+    </div>
+    <div class="edu-item">
+      <div class="edu-title">12th Grade — 76.6%</div>
+      <div class="edu-sub">Adarsh Higher Secondary School, Nagda (MP Board) | 2023</div>
+    </div>
+
+    <div class="section-title">Certification</div>
+    <div class="cert-text">Frontend Developer — Issued by Skilledu.in (Certificate No: SU0525FA044)</div>
+
+    <div class="section-title">Languages</div>
+    <div class="lang-text">Hindi, English</div>
+  </div>
+
+</body>
+</html>

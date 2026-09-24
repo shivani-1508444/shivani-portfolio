@@ -42,7 +42,7 @@ const Certifications = () => {
               transition={{ duration: 0.5, delay: index * 0.1 }}
             >
               <div className={styles.imageWrapper}>
-                <img src={cert.image} alt={cert.title} className={styles.image} />
+                <img src={cert.image} alt={cert.title} className={styles.image} onError={(e) => { e.target.src = 'https://via.placeholder.com/400x250'; }} />
                 <div className={styles.overlay}>
                   <a href={cert.link} target="_blank" rel="noreferrer" className={styles.verifyBtn}>
                     Verify <FiExternalLink />

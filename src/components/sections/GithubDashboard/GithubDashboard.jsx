@@ -32,16 +32,17 @@ const GithubDashboard = () => {
         setError("Unable to load GitHub data. Please check the username or API rate limits.");
         // Fallback dummy data for demo purposes if API fails
         setProfile({
-          public_repos: 42,
-          followers: 120,
-          following: 15,
-          avatar_url: 'https://via.placeholder.com/150',
+          public_repos: 4,
+          followers: 10,
+          following: 5,
+          avatar_url: '/profilo/profile.jpg',
           login: GITHUB_USERNAME
         });
         setRepos([
-          { id: 1, name: 'portfolio-v2', description: 'My premium portfolio built with React.', stargazers_count: 5, forks_count: 1, language: 'JavaScript', html_url: '#' },
-          { id: 2, name: 'smart-resume-analyzer', description: 'AI powered resume analyzer.', stargazers_count: 12, forks_count: 3, language: 'Python', html_url: '#' },
-          { id: 3, name: 'e-commerce-api', description: 'Robust backend for e-commerce.', stargazers_count: 8, forks_count: 2, language: 'TypeScript', html_url: '#' },
+          { id: 1, name: 'RailSmart-AI-Railway-System', description: 'IRCTC-style AI-powered railway booking platform with 9 pages, 11 DB models & Socket.IO', stargazers_count: 5, forks_count: 2, language: 'JavaScript', html_url: 'https://github.com/shivani-1508444/RailSmart-AI-Railway-System' },
+          { id: 2, name: 'smart-resume-analyzer', description: 'Smart Resume Analyzer with ATS score calculation, skill analysis & improvement advice.', stargazers_count: 4, forks_count: 1, language: 'JavaScript', html_url: 'https://github.com/shivani-1508444/smart-resume-analyzer' },
+          { id: 3, name: 'simhastha-website', description: '10-page responsive e-commerce web platform themed around Ujjain Simhastha Mahakumbh.', stargazers_count: 3, forks_count: 1, language: 'JavaScript', html_url: 'https://github.com/shivani-1508444/simhastha-website' },
+          { id: 4, name: 'code-complier', description: 'Multi-language code compilation platform with instant output, OCR & Voice-to-Text.', stargazers_count: 2, forks_count: 1, language: 'JavaScript', html_url: 'https://github.com/shivani-1508444/code-complier' }
         ]);
       } finally {
         setLoading(false);

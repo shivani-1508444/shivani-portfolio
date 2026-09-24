@@ -5,38 +5,45 @@ import {
   FaHtml5, FaCss3Alt, FaJs, FaReact, FaBootstrap, FaNodeJs, FaGitAlt, FaGithub
 } from 'react-icons/fa';
 import { 
-  SiTailwindcss, SiExpress, SiMongodb, SiPostman, SiMysql
+  SiTailwindcss, SiExpress, SiMongodb, SiSocketdotio, SiJsonwebtokens
 } from 'react-icons/si';
 import { VscCode } from 'react-icons/vsc';
+import { FiServer } from 'react-icons/fi';
 
 const techCategories = [
   {
-    title: "Frontend Development",
+    title: "Languages & Core",
     skills: [
       { name: 'HTML5', icon: <FaHtml5 color="#E34F26" />, level: 90 },
       { name: 'CSS3', icon: <FaCss3Alt color="#1572B6" />, level: 85 },
-      { name: 'JavaScript', icon: <FaJs color="#F7DF1E" />, level: 85 },
-      { name: 'React.js', icon: <FaReact color="#61DAFB" />, level: 80 },
-      { name: 'Tailwind CSS', icon: <SiTailwindcss color="#38B2AC" />, level: 90 },
-      { name: 'Bootstrap', icon: <FaBootstrap color="#7952B3" />, level: 85 }
+      { name: 'JavaScript', icon: <FaJs color="#F7DF1E" />, level: 85 }
+    ]
+  },
+  {
+    title: "Frontend Development",
+    skills: [
+      { name: 'React.js', icon: <FaReact color="#61DAFB" />, level: 88 },
+      { name: 'Bootstrap', icon: <FaBootstrap color="#7952B3" />, level: 85 },
+      { name: 'Tailwind CSS', icon: <SiTailwindcss color="#38B2AC" />, level: 85 },
+      { name: 'Responsive Web Design', icon: <FaHtml5 color="#38B2AC" />, level: 90 }
     ]
   },
   {
     title: "Backend & Database",
     skills: [
-      { name: 'Node.js', icon: <FaNodeJs color="#339933" />, level: 75 },
-      { name: 'Express.js', icon: <SiExpress color="#888888" />, level: 80 },
-      { name: 'MongoDB', icon: <SiMongodb color="#47A248" />, level: 80 },
-      { name: 'MySQL', icon: <SiMysql color="#4479A1" />, level: 70 }
+      { name: 'Node.js', icon: <FaNodeJs color="#339933" />, level: 82 },
+      { name: 'Express.js', icon: <SiExpress color="#888888" />, level: 85 },
+      { name: 'REST APIs', icon: <FiServer color="#61DAFB" />, level: 88 },
+      { name: 'JWT Authentication', icon: <SiJsonwebtokens color="#D63AF9" />, level: 85 },
+      { name: 'Socket.IO', icon: <SiSocketdotio color="#010101" />, level: 80 },
+      { name: 'MongoDB', icon: <SiMongodb color="#47A248" />, level: 85 }
     ]
   },
   {
     title: "Tools & Platforms",
     skills: [
-      { name: 'Git', icon: <FaGitAlt color="#F05032" />, level: 85 },
-      { name: 'GitHub', icon: <FaGithub color="#ffffff" />, level: 90 },
-      { name: 'VS Code', icon: <VscCode color="#007ACC" />, level: 95 },
-      { name: 'Postman', icon: <SiPostman color="#FF6C37" />, level: 85 }
+      { name: 'Git & GitHub', icon: <FaGithub color="#ffffff" />, level: 90 },
+      { name: 'VS Code', icon: <VscCode color="#007ACC" />, level: 95 }
     ]
   }
 ];
@@ -47,14 +54,14 @@ const TechStack = () => {
     visible: {
       opacity: 1,
       transition: {
-        staggerChildren: 0.2
+        staggerChildren: 0.15
       }
     }
   };
 
   const itemVariants = {
     hidden: { opacity: 0, y: 20 },
-    visible: { opacity: 1, y: 0, transition: { duration: 0.5 } }
+    visible: { opacity: 1, y: 0, transition: { duration: 0.4 } }
   };
 
   return (
@@ -67,8 +74,8 @@ const TechStack = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
         >
-          <h2 className={styles.title}>My <span className="text-gradient">Tech Stack</span></h2>
-          <p className={styles.subtitle}>Technologies, tools, and platforms I use to build scalable applications.</p>
+          <h2 className={styles.title}>Technical <span className="text-gradient">Skills</span></h2>
+          <p className={styles.subtitle}>Full breakdown of core languages, frontend, backend, database, and developer tools from my resume.</p>
         </motion.div>
 
         <div className={styles.categories}>
@@ -111,3 +118,4 @@ const TechStack = () => {
 };
 
 export default TechStack;
+

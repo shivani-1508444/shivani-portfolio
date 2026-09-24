@@ -4,8 +4,8 @@ import styles from './About.module.css';
 import { FiMail, FiMapPin, FiBook, FiGithub, FiLinkedin, FiDownload, FiCode, FiLayers, FiAward } from 'react-icons/fi';
 
 const stats = [
-  { icon: <FiCode />, value: '10+', label: 'Projects Built' },
-  { icon: <FiLayers />, value: '5+', label: 'Technologies' },
+  { icon: <FiCode />, value: '4+', label: 'Major Projects' },
+  { icon: <FiLayers />, value: '10+', label: 'Technologies' },
   { icon: <FiAward />, value: '1', label: 'Certification' },
 ];
 
@@ -79,7 +79,7 @@ const About = () => {
               Motivated MERN Stack Developer skilled in <strong>MongoDB, Express.js, React.js, and Node.js</strong>, with a strong foundation in HTML, CSS, and JavaScript. Experienced in building responsive, user-friendly web applications using Bootstrap and Tailwind CSS, and passionate about developing full-stack solutions.
             </p>
             <p className={styles.bio}>
-              Currently in the final year of <strong>B.Tech in Computer Science</strong>, with a strong passion for learning new technologies and applying technical knowledge to real-world projects. Actively seeking internship and job opportunities.
+              Currently in the final year of <strong>B.Tech in Computer Science</strong> at <strong>Shri Guru Sandipani Institute of Science & Technology, Ujjain (RGPV University)</strong>, with a strong passion for learning new technologies and applying technical knowledge to real-world projects. Actively seeking full-stack and frontend development opportunities.
             </p>
 
             <div className={styles.infoGrid}>
@@ -87,16 +87,24 @@ const About = () => {
                 <FiBook className={styles.infoIcon} />
                 <div>
                   <strong>Education</strong>
-                  <p>B.Tech CSE — SGSITS, Ujjain (RGPV)</p>
-                  <span className={styles.infoMeta}>2023 – Present</span>
+                  <p>B.Tech in CS (Pursuing)</p>
+                  <span className={styles.infoMeta}>Shri Guru Sandipani Inst. of Sci. & Tech, Ujjain (2023 – Present)</span>
+                </div>
+              </div>
+              <div className={styles.infoCard}>
+                <FiBook className={styles.infoIcon} />
+                <div>
+                  <strong>Higher Secondary (12th)</strong>
+                  <p>76.6% — MP Board</p>
+                  <span className={styles.infoMeta}>Adarsh Higher Secondary School, Nagda (2023)</span>
                 </div>
               </div>
               <div className={styles.infoCard}>
                 <FiMapPin className={styles.infoIcon} />
                 <div>
                   <strong>Location</strong>
-                  <p>Nagda, Madhya Pradesh</p>
-                  <span className={styles.infoMeta}>India</span>
+                  <p>Nagda, Madhya Pradesh, India</p>
+                  <span className={styles.infoMeta}>Open to Remote / On-site</span>
                 </div>
               </div>
               <div className={styles.infoCard}>
@@ -104,7 +112,7 @@ const About = () => {
                 <div>
                   <strong>Email</strong>
                   <p>shivanipanchal1508@gmail.com</p>
-                  <span className={styles.infoMeta}>Available for hire</span>
+                  <span className={styles.infoMeta}>+91 7354074656</span>
                 </div>
               </div>
             </div>
@@ -112,7 +120,7 @@ const About = () => {
             <div className={styles.softSkills}>
               <h4>Soft Skills</h4>
               <div className={styles.skillTags}>
-                {['Problem Solving', 'Team Collaboration', 'Communication', 'Adaptability', 'Quick Learning'].map((skill, i) => (
+                {['Problem Solving', 'Team Collaboration', 'Communication Skills', 'Adaptability', 'Quick Learning'].map((skill, i) => (
                   <span key={i} className={styles.skillTag}>{skill}</span>
                 ))}
               </div>
@@ -130,10 +138,10 @@ const About = () => {
               <a href="https://github.com/shivani-1508444" target="_blank" rel="noreferrer" className={styles.btnPrimary}>
                 <FiGithub /> View GitHub
               </a>
-              <a href="https://linkedin.com/in/shivani-panchal-424a78369" target="_blank" rel="noreferrer" className={styles.btnOutline}>
+              <a href="https://linkedin.com/in/shivani1508" target="_blank" rel="noreferrer" className={styles.btnOutline}>
                 <FiLinkedin /> LinkedIn
               </a>
-              <a href="/profilo/resume.docx" download className={styles.btnOutline}>
+              <a href="/profilo/resume.pdf" target="_blank" rel="noreferrer" download="Shivani_Panchal_Resume.pdf" className={styles.btnOutline}>
                 <FiDownload /> Resume
               </a>
             </div>
@@ -145,3 +153,4 @@ const About = () => {
 };
 
 export default About;
+

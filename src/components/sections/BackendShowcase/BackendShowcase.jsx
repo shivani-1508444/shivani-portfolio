@@ -1,50 +1,50 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import styles from './BackendShowcase.module.css';
-import { FiDatabase, FiServer, FiLock, FiCode, FiLayers, FiGlobe } from 'react-icons/fi';
+import { FiDatabase, FiServer, FiLock, FiCode, FiLayers, FiGlobe, FiZap } from 'react-icons/fi';
 
 const mernFeatures = [
   {
     id: 1,
-    title: 'RESTful API Architecture',
-    description: 'Design and implementation of robust REST APIs following industry standard conventions, HTTP methods, and status codes.',
-    icon: <FiServer />,
-    endpoints: ['GET /api/v1/users', 'POST /api/v1/posts', 'PUT /api/v1/profile']
+    title: '11+ MongoDB Data Models',
+    description: 'Designed complex NoSQL database schemas for train search, PNR tracking, seat bookings, user profiles, and waitlist prediction models.',
+    icon: <FiDatabase />,
+    endpoints: ['mongoose.Schema({ trainNo, route })', 'Model.find().populate("user")', 'aggregation.pipeline()']
   },
   {
     id: 2,
-    title: 'Authentication & Security',
-    description: 'Secure authentication flows using JWT, bcrypt password hashing, and middleware for role-based access control.',
-    icon: <FiLock />,
-    endpoints: ['POST /api/auth/login', 'POST /api/auth/register', 'GET /api/auth/verify']
+    title: 'Real-Time Socket.IO Integration',
+    description: 'Implemented Socket.IO WebSockets for instant live status updates, live seat availability, and AI RailBot live assistant messages.',
+    icon: <FiZap />,
+    endpoints: ['io.on("connection", socket)', 'socket.emit("liveStatusUpdate")', 'socket.on("trainSearch")']
   },
   {
     id: 3,
-    title: 'MongoDB & MySQL',
-    description: 'Data modeling with Mongoose ODM for MongoDB and structured queries with MySQL. Aggregation pipelines, indexing, and relational data management.',
-    icon: <FiDatabase />,
-    endpoints: ['db.collection.aggregate()', 'SELECT * FROM users', 'Model.find().populate()']
+    title: 'JWT Authentication & Security',
+    description: 'Secure full-stack user authentication flows using JSON Web Tokens (JWT), password hashing with bcrypt, and express middleware protection.',
+    icon: <FiLock />,
+    endpoints: ['POST /api/auth/login', 'POST /api/auth/register', 'jwt.verify(token, secret)']
   },
   {
     id: 4,
-    title: 'CRUD Operations',
-    description: 'Complete data lifecycle management with error handling, input validation using Joi/express-validator, and pagination.',
-    icon: <FiCode />,
-    endpoints: ['GET /items?page=1&limit=10', 'DELETE /items/:id', 'PATCH /items/:id']
+    title: 'RESTful API Architecture',
+    description: 'Built robust Express REST APIs for RailSmart (9 pages, 11 DB models), handling search, PNR status, booking, and admin dashboards.',
+    icon: <FiServer />,
+    endpoints: ['GET /api/trains/search', 'POST /api/bookings/create', 'GET /api/pnr/:pnrNo']
   },
   {
     id: 5,
-    title: 'React.js Frontend',
-    description: 'Component-based UI architecture with hooks, state management, responsive layouts using CSS Modules, Bootstrap & Tailwind CSS.',
+    title: 'React.js State & UI Architecture',
+    description: 'Component-driven frontend development using React hooks, custom state management, Tailwind CSS & Bootstrap for responsive layouts.',
     icon: <FiLayers />,
-    endpoints: ['useState()', 'useEffect()', 'React Router DOM']
+    endpoints: ['useState() & useEffect()', 'React Context API', 'Responsive Grid & Flexbox']
   },
   {
     id: 6,
-    title: 'Full Stack Deployment',
-    description: 'End-to-end MERN stack application deployment with Vercel, environment variables, and production-ready builds.',
+    title: 'Deployment & Production',
+    description: 'Deployed full-stack web applications to Vercel with environment variable security and optimized bundle sizes.',
     icon: <FiGlobe />,
-    endpoints: ['npm run build', 'vercel deploy', 'dotenv config']
+    endpoints: ['rail-smart-ai-railway-system.vercel.app', 'singhasth2028.vercel.app', 'npm run build']
   }
 ];
 
@@ -59,8 +59,8 @@ const BackendShowcase = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
         >
-          <h2 className={styles.title}>MERN Stack <span className="text-gradient">Showcase</span></h2>
-          <p className={styles.subtitle}>Full-stack expertise — from React UI to Node.js APIs to MongoDB & MySQL databases.</p>
+          <h2 className={styles.title}>MERN & Backend <span className="text-gradient">Capabilities</span></h2>
+          <p className={styles.subtitle}>Architecture highlights from RailSmart AI Railway System, Smart Resume Analyzer & full-stack projects.</p>
         </motion.div>
 
         <div className={styles.grid}>
@@ -80,7 +80,7 @@ const BackendShowcase = () => {
               <p className={styles.cardDescription}>{feature.description}</p>
               
               <div className={styles.endpointsList}>
-                <h4>Code Snippets</h4>
+                <h4>Key Code Snippets / Endpoints</h4>
                 <ul>
                   {feature.endpoints.map((endpoint, i) => (
                     <li key={i}><code>{endpoint}</code></li>
@@ -96,3 +96,4 @@ const BackendShowcase = () => {
 };
 
 export default BackendShowcase;
+

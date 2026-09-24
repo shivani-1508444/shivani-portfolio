@@ -1,13 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import styles from './Hero.module.css';
-import { FiDownload, FiMail, FiGithub, FiLinkedin, FiTwitter } from 'react-icons/fi';
+import { FiDownload, FiMail, FiGithub, FiLinkedin } from 'react-icons/fi';
 
 const titles = [
   "MERN Stack Developer",
-  "React Developer",
-  "Backend Developer",
-  "Open Source Learner"
+  "React.js Developer",
+  "Node.js & Express Developer",
+  "B.Tech CS Undergrad"
 ];
 
 const Hero = () => {
@@ -74,14 +74,14 @@ const Hero = () => {
               <span className={styles.cursor}>|</span>
             </h3>
             <p className={styles.bio}>
-              Motivated MERN Stack Developer skilled in MongoDB, Express.js, React.js, and Node.js. Currently in final year of B.Tech in Computer Science — passionate about building full-stack solutions.
+              Motivated MERN Stack Developer skilled in MongoDB, Express.js, React.js, and Node.js. Currently in final year of B.Tech in Computer Science at Shri Guru Sandipani Institute of Science & Technology, Ujjain — passionate about building full-stack web applications.
             </p>
 
             <div className={styles.actions}>
               <a href="#projects" className={styles.primaryBtn}>
                 View Projects
               </a>
-              <a href="/profilo/resume.docx" download className={styles.secondaryBtn}>
+              <a href="/profilo/resume.pdf" target="_blank" rel="noreferrer" download="Shivani_Panchal_Resume.pdf" className={styles.secondaryBtn}>
                 <FiDownload /> Resume
               </a>
             </div>
@@ -90,7 +90,7 @@ const Hero = () => {
               <a href="https://github.com/shivani-1508444" target="_blank" rel="noreferrer" aria-label="GitHub">
                 <FiGithub />
               </a>
-              <a href="https://linkedin.com/in/shivani-panchal-424a78369" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+              <a href="https://linkedin.com/in/shivani1508" target="_blank" rel="noreferrer" aria-label="LinkedIn">
                 <FiLinkedin />
               </a>
               <a href="mailto:shivanipanchal1508@gmail.com" aria-label="Email">
@@ -115,3 +115,4 @@ const Hero = () => {
 };
 
 export default Hero;
+

@@ -58,7 +58,9 @@ const Contact = () => {
                 <div className={styles.iconWrapper}><FiMail /></div>
                 <div>
                   <h4>Email</h4>
-                  <p>shivanipanchal1508@gmail.com</p>
+                  <a href="mailto:shivanipanchal1508@gmail.com" style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>
+                    shivanipanchal1508@gmail.com
+                  </a>
                 </div>
               </div>
               
@@ -66,7 +68,9 @@ const Contact = () => {
                 <div className={styles.iconWrapper}><FiPhone /></div>
                 <div>
                   <h4>Phone</h4>
-                  <p>+91 73540 74656</p>
+                  <a href="tel:+917354074656" style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>
+                    +91 73540 74656
+                  </a>
                 </div>
               </div>
               

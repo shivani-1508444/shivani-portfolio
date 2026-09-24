@@ -25,9 +25,12 @@ const Navbar = () => {
   const navLinks = [
     { name: 'Home', href: '#hero' },
     { name: 'About', href: '#about' },
+    { name: 'Skills', href: '#techstack' },
     { name: 'Projects', href: '#projects' },
-    { name: 'Experience', href: '#experience' },
+    { name: 'Journey', href: '#experience' },
+    { name: 'Certifications', href: '#certifications' },
     { name: 'Contact', href: '#contact' },
+    { name: 'Resume 📄', href: '/profilo/resume.pdf', isExternal: true },
   ];
 
   return (
@@ -43,6 +46,8 @@ const Navbar = () => {
               key={index} 
               href={link.href}
               className={styles.link}
+              target={link.isExternal ? "_blank" : undefined}
+              rel={link.isExternal ? "noreferrer" : undefined}
               onClick={() => setMenuOpen(false)}
             >
               {link.name}
