@@ -18,7 +18,7 @@ const allProjects = [
     tags: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'JWT', 'Socket.IO', 'REST APIs'],
     category: 'Full Stack',
     github: 'https://github.com/shivani-1508444/RailSmart-AI-Railway-System',
-    demo: 'https://rail-smart-ai-railway-system.vercel.app'
+    demo: 'https://rail-smart-ai-railway-system.vercel.app/'
   },
   {
     id: 2,
@@ -52,22 +52,7 @@ const allProjects = [
     github: 'https://github.com/shivani-1508444/simhastha-website',
     demo: 'https://singhasth2028.vercel.app'
   },
-  {
-    id: 4,
-    title: 'Online Code Compiler',
-    subtitle: 'Duo Project',
-    description: 'A multi-language web-based code execution environment supporting HTML, CSS, JavaScript, Python, and Dart with instant live output rendering, Image-to-Text OCR, and Voice-to-Text code transcription.',
-    features: [
-      'Supports HTML, CSS, JavaScript, Python, and Dart code compilation & instant output',
-      'Integrated Image-to-Text OCR and Voice-to-Text accessibility conversions',
-      'Clean interactive code workspace with high-contrast UI'
-    ],
-    image: '/projects/project3.jpg',
-    tags: ['HTML5', 'CSS3', 'JavaScript', 'Python', 'Dart', 'OCR', 'Voice-to-Text'],
-    category: 'Tools',
-    github: 'https://github.com/shivani-1508444/code-complier',
-    demo: 'https://github.com/shivani-1508444/code-complier'
-  }
+
 ];
 
 const categories = ['All', 'Full Stack', 'Frontend', 'Tools'];
