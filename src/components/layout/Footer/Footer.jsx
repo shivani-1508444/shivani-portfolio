@@ -1,4 +1,3 @@
-import React from 'react';
 import styles from './Footer.module.css';
 import { FiGithub, FiLinkedin, FiMail, FiPhone, FiHeart } from 'react-icons/fi';
 

@@ -30,7 +30,7 @@
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 2.5rem;
 }
 
@@ -113,4 +113,5 @@
   background: rgba(59, 130, 246, 0.1);
   padding: 0.2rem 0.5rem;
   border-radius: 4px;
+  overflow-wrap: anywhere;
 }

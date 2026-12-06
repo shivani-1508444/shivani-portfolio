@@ -1,7 +1,6 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import styles from './BackendShowcase.module.css';
-import { FiDatabase, FiServer, FiLock, FiCode, FiLayers, FiGlobe, FiZap } from 'react-icons/fi';
+import { FiDatabase, FiServer, FiLock, FiLayers, FiGlobe, FiZap } from 'react-icons/fi';
 
 const mernFeatures = [
   {

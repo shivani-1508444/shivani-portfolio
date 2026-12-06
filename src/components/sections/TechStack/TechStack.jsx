@@ -1,8 +1,7 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import styles from './TechStack.module.css';
 import { 
-  FaHtml5, FaCss3Alt, FaJs, FaReact, FaBootstrap, FaNodeJs, FaGitAlt, FaGithub
+  FaHtml5, FaCss3Alt, FaJs, FaReact, FaBootstrap, FaNodeJs, FaGithub
 } from 'react-icons/fa';
 import { 
   SiTailwindcss, SiExpress, SiMongodb, SiSocketdotio, SiJsonwebtokens

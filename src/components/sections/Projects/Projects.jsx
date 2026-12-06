@@ -1,24 +1,25 @@
-import React, { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import styles from './Projects.module.css';
-import { FiGithub, FiExternalLink, FiSearch, FiCheckCircle } from 'react-icons/fi';
+import { FiGithub, FiExternalLink, FiSearch, FiCheckCircle, FiServer } from 'react-icons/fi';
 
 const allProjects = [
   {
     id: 1,
     title: 'RailSmart – AI-Powered Train Booking System',
     subtitle: 'Flagship Project',
-    description: 'An IRCTC-style full-stack railway booking platform featuring 9 responsive pages, 11 database models, AI RailBot assistant, waitlist prediction, PNR tracking, and real-time Socket.IO updates.',
+    description: 'An IRCTC-style railway booking platform with 9 pages and 11 database models for train search, booking, PNR, live status, and dashboards.',
     features: [
       '9 pages & 11 database models covering search, booking, PNR, live status, and dashboards',
-      '11+ AI features including AI RailBot assistant and waitlist prediction model',
-      'JWT authentication, MongoDB data storage, REST APIs & Socket.IO real-time capabilities'
+      '11+ AI-powered features, including the AI RailBot assistant and waitlist prediction',
+      'JWT authentication, MongoDB Atlas, REST APIs & Socket.IO real-time capabilities'
     ],
     image: '/projects/railsmart.png',
     tags: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'JWT', 'Socket.IO', 'REST APIs'],
     category: 'Full Stack',
     github: 'https://github.com/shivani-1508444/RailSmart-AI-Railway-System',
-    demo: 'https://rail-smart-ai-railway-system.vercel.app/'
+    demo: 'https://rail-smart-ai-railway-system.vercel.app/',
+    backend: 'https://railsmart-ai-railway-system.onrender.com'
   },
   {
     id: 2,
@@ -34,7 +35,7 @@ const allProjects = [
     tags: ['React.js', 'JavaScript', 'CSS3', 'LocalStorage', 'ATS Analysis'],
     category: 'Frontend',
     github: 'https://github.com/shivani-1508444/smart-resume-analyzer',
-    demo: 'https://github.com/shivani-1508444/smart-resume-analyzer'
+    demo: 'https://smart-resume-analyzer-gules.vercel.app'
   },
   {
     id: 3,
@@ -60,26 +61,14 @@ const categories = ['All', 'Full Stack', 'Frontend', 'Tools'];
 const Projects = () => {
   const [filter, setFilter] = useState('All');
   const [searchQuery, setSearchQuery] = useState('');
-  const [filteredProjects, setFilteredProjects] = useState(allProjects);
-
-  useEffect(() => {
-    let result = allProjects;
-
-    if (filter !== 'All') {
-      result = result.filter(project => project.category === filter);
-    }
-
-    if (searchQuery.trim() !== '') {
-      const query = searchQuery.toLowerCase();
-      result = result.filter(project =>
-        project.title.toLowerCase().includes(query) ||
-        project.description.toLowerCase().includes(query) ||
-        project.tags.some(tag => tag.toLowerCase().includes(query))
-      );
-    }
-
-    setFilteredProjects(result);
-  }, [filter, searchQuery]);
+  const query = searchQuery.trim().toLowerCase();
+  const filteredProjects = allProjects.filter(project =>
+    (filter === 'All' || project.category === filter) &&
+    (!query ||
+      project.title.toLowerCase().includes(query) ||
+      project.description.toLowerCase().includes(query) ||
+      project.tags.some(tag => tag.toLowerCase().includes(query)))
+  );
 
   return (
     <section className={styles.projects} id="projects">
@@ -142,6 +131,11 @@ const Projects = () => {
                       {project.demo && (
                         <a href={project.demo} target="_blank" rel="noreferrer" className={styles.iconBtn} aria-label="Live Demo">
                           <FiExternalLink />
+                        </a>
+                      )}
+                      {project.backend && (
+                        <a href={project.backend} target="_blank" rel="noreferrer" className={styles.iconBtn} aria-label="Backend API">
+                          <FiServer />
                         </a>
                       )}
                     </div>

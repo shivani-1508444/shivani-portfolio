@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import styles from './About.module.css';
 import { FiMail, FiMapPin, FiBook, FiGithub, FiLinkedin, FiDownload, FiCode, FiLayers, FiAward } from 'react-icons/fi';

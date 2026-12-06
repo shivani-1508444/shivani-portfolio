@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import styles from './Navbar.module.css';
 import { FiSun, FiMoon, FiMenu, FiX } from 'react-icons/fi';
 

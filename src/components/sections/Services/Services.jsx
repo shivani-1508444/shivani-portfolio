@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import styles from './Services.module.css';
 import { FiLayout, FiServer, FiSmartphone, FiDatabase } from 'react-icons/fi';

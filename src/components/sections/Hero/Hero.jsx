@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import styles from './Hero.module.css';
 import { FiDownload, FiMail, FiGithub, FiLinkedin } from 'react-icons/fi';
@@ -9,6 +9,13 @@ const titles = [
   "Node.js & Express Developer",
   "B.Tech CS Undergrad"
 ];
+
+const particles = Array.from({ length: 20 }, (_, index) => ({
+  x: (index % 2 === 0 ? 1 : -1) * ((index * 37) % 200),
+  duration: 10 + ((index * 7) % 10),
+  delay: (index * 3) % 10,
+  left: `${(index * 37) % 100}%`,
+}));
 
 const Hero = () => {
   const [titleIndex, setTitleIndex] = useState(0);
@@ -37,23 +44,23 @@ const Hero = () => {
     <section className={styles.hero} id="hero">
       {/* Animated Background Particles Concept */}
       <div className={styles.particles}>
-        {[...Array(20)].map((_, i) => (
+        {particles.map((particle, index) => (
           <motion.div
-            key={i}
+            key={index}
             className={styles.particle}
             animate={{
               y: [0, -1000],
-              x: [0, Math.random() * 200 - 100],
+              x: [0, particle.x],
               opacity: [0, 1, 0],
             }}
             transition={{
-              duration: Math.random() * 10 + 10,
+              duration: particle.duration,
               repeat: Infinity,
               ease: "linear",
-              delay: Math.random() * 10,
+              delay: particle.delay,
             }}
             style={{
-              left: `${Math.random() * 100}%`,
+              left: particle.left,
               bottom: "-10%",
             }}
           />

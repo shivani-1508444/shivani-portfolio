@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { motion } from 'framer-motion';
 import styles from './Contact.module.css';
 import { FiMail, FiPhone, FiMapPin, FiSend } from 'react-icons/fi';

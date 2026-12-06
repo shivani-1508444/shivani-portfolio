@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import styles from './Certifications.module.css';
 import { FiAward, FiExternalLink } from 'react-icons/fi';

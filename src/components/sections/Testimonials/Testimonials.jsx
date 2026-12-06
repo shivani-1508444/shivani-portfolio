@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import styles from './Testimonials.module.css';
 import { FaQuoteLeft } from 'react-icons/fa';

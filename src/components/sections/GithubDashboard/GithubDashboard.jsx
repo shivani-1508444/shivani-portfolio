@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import axios from 'axios';
 import { GitHubCalendar } from 'react-github-calendar';
@@ -11,7 +11,6 @@ const GithubDashboard = () => {
   const [profile, setProfile] = useState(null);
   const [repos, setRepos] = useState([]);
   const [loading, setLoading] = useState(true);
-  const [error, setError] = useState(null);
 
   useEffect(() => {
     const fetchGithubData = async () => {
@@ -26,10 +25,8 @@ const GithubDashboard = () => {
           `https://api.github.com/users/${GITHUB_USERNAME}/repos?sort=updated&per_page=6`
         );
         setRepos(reposRes.data);
-        setError(null);
       } catch (err) {
         console.error("Error fetching GitHub data:", err);
-        setError("Unable to load GitHub data. Please check the username or API rate limits.");
         // Fallback dummy data for demo purposes if API fails
         setProfile({
           public_repos: 4,

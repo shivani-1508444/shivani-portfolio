@@ -1,7 +1,6 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import styles from './Experience.module.css';
-import { FiBookOpen, FiCode, FiAward, FiServer, FiDatabase } from 'react-icons/fi';
+import { FiBookOpen, FiCode, FiAward, FiServer, FiBriefcase } from 'react-icons/fi';
 
 const timelineData = [
   {
@@ -43,6 +42,14 @@ const timelineData = [
     description: 'Earned Frontend Developer Certification from Skilledu.in (Cert No: SU0525FA044). Actively building full-stack web applications and seeking MERN Stack Developer roles.',
     icon: <FiAward />,
     tech: ['Frontend Certification', 'Skilledu.in', 'MERN Stack']
+  },
+  {
+    id: 6,
+    year: 'Oct 2026 – Present',
+    title: 'MERN Stack Intern at GeekTheory',
+    description: 'Develop responsive React interfaces and Node.js/Express REST APIs integrated with MongoDB. Built a real-time notification dashboard with an admin broadcast panel, live log stream, toast alerts, and persisted notification history.',
+    icon: <FiBriefcase />,
+    tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Socket.IO', 'GitHub']
   }
 ];
 
