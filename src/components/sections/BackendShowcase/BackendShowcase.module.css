@@ -48,13 +48,13 @@
 .card:hover {
   transform: translateY(-8px);
   border-color: var(--color-primary);
-  box-shadow: 0 15px 40px rgba(59, 130, 246, 0.15);
+  box-shadow: 0 15px 40px rgba(37, 99, 235, 0.15);
 }
 
 .iconContainer {
   width: 60px;
   height: 60px;
-  background: rgba(59, 130, 246, 0.1);
+  background: rgba(37, 99, 235, 0.1);
   border-radius: 16px;
   display: flex;
   align-items: center;
@@ -110,7 +110,7 @@
 .endpointsList code {
   font-family: 'Fira Code', 'Courier New', Courier, monospace;
   color: var(--color-primary);
-  background: rgba(59, 130, 246, 0.1);
+  background: rgba(37, 99, 235, 0.1);
   padding: 0.2rem 0.5rem;
   border-radius: 4px;
   overflow-wrap: anywhere;

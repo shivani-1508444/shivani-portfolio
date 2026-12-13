@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import styles from './Contact.module.css';
-import { FiMail, FiPhone, FiMapPin, FiSend } from 'react-icons/fi';
+import { FiMail, FiPhone, FiMapPin, FiSend, FiGithub, FiLinkedin } from 'react-icons/fi';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -81,6 +81,15 @@ const Contact = () => {
                   <p>Nagda, Madhya Pradesh, India</p>
                 </div>
               </div>
+            </div>
+
+            <div className={styles.socialLinks}>
+              <a href="https://github.com/shivani-1508444" target="_blank" rel="noreferrer" className={styles.socialLink}>
+                <FiGithub /> GitHub
+              </a>
+              <a href="https://linkedin.com/in/shivani1508" target="_blank" rel="noreferrer" className={styles.socialLink}>
+                <FiLinkedin /> LinkedIn
+              </a>
             </div>
           </motion.div>
 

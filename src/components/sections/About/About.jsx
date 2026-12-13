@@ -3,9 +3,9 @@ import styles from './About.module.css';
 import { FiMail, FiMapPin, FiBook, FiGithub, FiLinkedin, FiDownload, FiCode, FiLayers, FiAward } from 'react-icons/fi';
 
 const stats = [
-  { icon: <FiCode />, value: '4+', label: 'Major Projects' },
-  { icon: <FiLayers />, value: '10+', label: 'Technologies' },
-  { icon: <FiAward />, value: '1', label: 'Certification' },
+  { icon: <FiCode />, value: '3', label: 'Deployed Projects' },
+  { icon: <FiLayers />, value: '15+', label: 'Skills & Tools' },
+  { icon: <FiAward />, value: '2', label: 'Certifications' },
 ];
 
 const About = () => {
@@ -34,7 +34,7 @@ const About = () => {
             transition={{ duration: 0.7 }}
           >
             <div className={styles.imgWrapper}>
-              <img src="/profilo/profile.jpg" alt="Shivani Panchal" className={styles.profileImg} />
+              <img src="/images/profile/profile.jpg" alt="Shivani Panchal" className={styles.profileImg} />
               <div className={styles.imgGlow}></div>
               <div className={styles.imgFrame}></div>
             </div>
@@ -71,14 +71,14 @@ const About = () => {
           >
             <div className={styles.nameBlock}>
               <h3>Shivani Panchal</h3>
-              <span className={styles.roleBadge}>MERN Stack Developer</span>
+              <span className={styles.roleBadge}>MERN Stack Developer | Full Stack Developer</span>
             </div>
 
             <p className={styles.bio}>
-              Motivated MERN Stack Developer skilled in <strong>MongoDB, Express.js, React.js, and Node.js</strong>, with a strong foundation in HTML, CSS, and JavaScript. Experienced in building responsive, user-friendly web applications using Bootstrap and Tailwind CSS, and passionate about developing full-stack solutions.
+              MERN Stack Developer and current <strong>MERN Stack Intern at GeekTheory</strong> with hands-on experience building and deploying full-stack web applications using <strong>MongoDB, Express.js, React.js, and Node.js</strong>. Experienced in developing responsive React.js interfaces, RESTful APIs, MongoDB data modeling, JWT authentication, and real-time features with <strong>Socket.IO</strong>.
             </p>
             <p className={styles.bio}>
-              Currently in the final year of <strong>B.Tech in Computer Science</strong> at <strong>Shri Guru Sandipani Institute of Science & Technology, Ujjain (RGPV University)</strong>, with a strong passion for learning new technologies and applying technical knowledge to real-world projects. Actively seeking full-stack and frontend development opportunities.
+              Final-year <strong>B.Tech Computer Science</strong> student at <strong>Shri Guru Sandipani Institute of Science & Technology, Ujjain (RGPV University)</strong> with three deployed projects, API testing experience using Postman, and deployments on Vercel and Render. Seeking a Full Stack Developer or MERN Stack Developer role.
             </p>
 
             <div className={styles.infoGrid}>
@@ -86,8 +86,8 @@ const About = () => {
                 <FiBook className={styles.infoIcon} />
                 <div>
                   <strong>Education</strong>
-                  <p>B.Tech in CS (Pursuing)</p>
-                  <span className={styles.infoMeta}>Shri Guru Sandipani Inst. of Sci. & Tech, Ujjain (2023 – Present)</span>
+                  <p>B.Tech in Computer Science (4th Year)</p>
+                  <span className={styles.infoMeta}>RGPV University, Ujjain • CGPA: 7.17/10 (2023 – Present)</span>
                 </div>
               </div>
               <div className={styles.infoCard}>
@@ -103,7 +103,7 @@ const About = () => {
                 <div>
                   <strong>Location</strong>
                   <p>Nagda, Madhya Pradesh, India</p>
-                  <span className={styles.infoMeta}>Open to Remote / On-site</span>
+                  <span className={styles.infoMeta}>MERN Stack Intern @ GeekTheory, Ujjain</span>
                 </div>
               </div>
               <div className={styles.infoCard}>
@@ -117,9 +117,9 @@ const About = () => {
             </div>
 
             <div className={styles.softSkills}>
-              <h4>Soft Skills</h4>
+              <h4>Core Technical Concepts</h4>
               <div className={styles.skillTags}>
-                {['Problem Solving', 'Team Collaboration', 'Communication Skills', 'Adaptability', 'Quick Learning'].map((skill, i) => (
+                {['Full-Stack Development', 'REST APIs', 'JWT Authentication', 'Socket.IO', 'CRUD Operations', 'Deployment'].map((skill, i) => (
                   <span key={i} className={styles.skillTag}>{skill}</span>
                 ))}
               </div>
@@ -140,7 +140,7 @@ const About = () => {
               <a href="https://linkedin.com/in/shivani1508" target="_blank" rel="noreferrer" className={styles.btnOutline}>
                 <FiLinkedin /> LinkedIn
               </a>
-              <a href="/profilo/resume.pdf" target="_blank" rel="noreferrer" download="Shivani_Panchal_Resume.pdf" className={styles.btnOutline}>
+              <a href="/documents/resume/Shivani-Panchal-Resume.pdf" target="_blank" rel="noreferrer" download="Shivani-Panchal-Resume.pdf" className={styles.btnOutline}>
                 <FiDownload /> Resume
               </a>
             </div>

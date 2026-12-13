@@ -7,24 +7,14 @@
   padding-top: var(--header-height);
 }
 
-.particles {
+.ambientGlow {
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
+  inset: 0;
   z-index: 0;
   pointer-events: none;
-}
-
-.particle {
-  position: absolute;
-  width: 6px;
-  height: 6px;
-  background: var(--color-primary);
-  border-radius: 50%;
-  opacity: 0.3;
-  box-shadow: 0 0 10px var(--color-primary);
+  background:
+    radial-gradient(circle at 15% 25%, rgba(37, 99, 235, 0.08), transparent 45%),
+    radial-gradient(circle at 85% 70%, rgba(6, 182, 212, 0.08), transparent 45%);
 }
 
 .container {
@@ -98,12 +88,12 @@
 .primaryBtn {
   background: var(--gradient-primary);
   color: #fff;
-  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+  box-shadow: 0 4px 15px rgba(37, 99, 235, 0.4);
 }
 
 .primaryBtn:hover {
   transform: translateY(-3px);
-  box-shadow: 0 6px 20px rgba(59, 130, 246, 0.6);
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.6);
 }
 
 .secondaryBtn {

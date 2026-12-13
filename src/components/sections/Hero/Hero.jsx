@@ -4,18 +4,11 @@ import styles from './Hero.module.css';
 import { FiDownload, FiMail, FiGithub, FiLinkedin } from 'react-icons/fi';
 
 const titles = [
-  "MERN Stack Developer",
-  "React.js Developer",
-  "Node.js & Express Developer",
-  "B.Tech CS Undergrad"
+  "MERN Stack Developer | Full Stack Developer",
+  "MERN Stack Intern at GeekTheory",
+  "React.js & Node.js Developer",
+  "Final-Year B.Tech CS Student"
 ];
-
-const particles = Array.from({ length: 20 }, (_, index) => ({
-  x: (index % 2 === 0 ? 1 : -1) * ((index * 37) % 200),
-  duration: 10 + ((index * 7) % 10),
-  delay: (index * 3) % 10,
-  left: `${(index * 37) % 100}%`,
-}));
 
 const Hero = () => {
   const [titleIndex, setTitleIndex] = useState(0);
@@ -42,30 +35,7 @@ const Hero = () => {
 
   return (
     <section className={styles.hero} id="hero">
-      {/* Animated Background Particles Concept */}
-      <div className={styles.particles}>
-        {particles.map((particle, index) => (
-          <motion.div
-            key={index}
-            className={styles.particle}
-            animate={{
-              y: [0, -1000],
-              x: [0, particle.x],
-              opacity: [0, 1, 0],
-            }}
-            transition={{
-              duration: particle.duration,
-              repeat: Infinity,
-              ease: "linear",
-              delay: particle.delay,
-            }}
-            style={{
-              left: particle.left,
-              bottom: "-10%",
-            }}
-          />
-        ))}
-      </div>
+      <div className={styles.ambientGlow} aria-hidden="true" />
 
       <div className={styles.container}>
         <div className={styles.content}>
@@ -81,14 +51,14 @@ const Hero = () => {
               <span className={styles.cursor}>|</span>
             </h3>
             <p className={styles.bio}>
-              Motivated MERN Stack Developer skilled in MongoDB, Express.js, React.js, and Node.js. Currently in final year of B.Tech in Computer Science at Shri Guru Sandipani Institute of Science & Technology, Ujjain — passionate about building full-stack web applications.
+              MERN Stack Developer and current MERN Stack Intern at GeekTheory with 3 deployed projects. Skilled in React.js, Node.js, Express.js, MongoDB, REST APIs, JWT Authentication, and Socket.IO — currently a final-year B.Tech Computer Science student.
             </p>
 
             <div className={styles.actions}>
               <a href="#projects" className={styles.primaryBtn}>
                 View Projects
               </a>
-              <a href="/profilo/resume.pdf" target="_blank" rel="noreferrer" download="Shivani_Panchal_Resume.pdf" className={styles.secondaryBtn}>
+              <a href="/documents/resume/Shivani-Panchal-Resume.pdf" target="_blank" rel="noreferrer" download="Shivani-Panchal-Resume.pdf" className={styles.secondaryBtn}>
                 <FiDownload /> Resume
               </a>
             </div>
@@ -114,7 +84,7 @@ const Hero = () => {
           transition={{ duration: 0.8, delay: 0.2 }}
         >
           <div className={styles.blob}></div>
-          <img src="/profilo/profile.jpg" alt="Shivani Panchal" className={styles.profileImg} onError={(e) => { e.target.src = 'https://via.placeholder.com/400'; }} />
+          <img src="/images/profile/profile.jpg" alt="Shivani Panchal" className={styles.profileImg} onError={(e) => { e.target.src = 'https://via.placeholder.com/400'; }} />
         </motion.div>
       </div>
     </section>

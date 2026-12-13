@@ -2,72 +2,18 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import styles from './Projects.module.css';
 import { FiGithub, FiExternalLink, FiSearch, FiCheckCircle, FiServer } from 'react-icons/fi';
-
-const allProjects = [
-  {
-    id: 1,
-    title: 'RailSmart – AI-Powered Train Booking System',
-    subtitle: 'Flagship Project',
-    description: 'An IRCTC-style railway booking platform with 9 pages and 11 database models for train search, booking, PNR, live status, and dashboards.',
-    features: [
-      '9 pages & 11 database models covering search, booking, PNR, live status, and dashboards',
-      '11+ AI-powered features, including the AI RailBot assistant and waitlist prediction',
-      'JWT authentication, MongoDB Atlas, REST APIs & Socket.IO real-time capabilities'
-    ],
-    image: '/projects/railsmart.png',
-    tags: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'JWT', 'Socket.IO', 'REST APIs'],
-    category: 'Full Stack',
-    github: 'https://github.com/shivani-1508444/RailSmart-AI-Railway-System',
-    demo: 'https://rail-smart-ai-railway-system.vercel.app/',
-    backend: 'https://railsmart-ai-railway-system.onrender.com'
-  },
-  {
-    id: 2,
-    title: 'Smart Resume Analyzer',
-    subtitle: 'Personal Project',
-    description: 'A 4-page intelligent resume parsing and evaluation platform with real-time ATS score calculation, resume preview, skill gap analysis, missing-skill detection, and actionable improvement suggestions.',
-    features: [
-      'ATS score generation, skill gap detection & personalized improvement feedback',
-      'User authentication & local-storage based client data management',
-      'Modular 4-page React.js architecture with clean, intuitive user UI'
-    ],
-    image: '/projects/project1.png',
-    tags: ['React.js', 'JavaScript', 'CSS3', 'LocalStorage', 'ATS Analysis'],
-    category: 'Frontend',
-    github: 'https://github.com/shivani-1508444/smart-resume-analyzer',
-    demo: 'https://smart-resume-analyzer-gules.vercel.app'
-  },
-  {
-    id: 3,
-    title: 'Simhastha Website',
-    subtitle: 'Team Project',
-    description: 'A 10-page responsive e-commerce web platform built for the Ujjain Simhastha Mahakumbh theme, featuring cultural showcases, product cataloging, category filtering, and shopping cart logic.',
-    features: [
-      'Developed 10 responsive pages tailored to Ujjain Simhastha Mahakumbh theme',
-      'Integrated product listing, category filtering, and dynamic cart functionality',
-      'Mobile-first responsive design using Bootstrap and modular CSS'
-    ],
-    image: '/projects/project2.png',
-    tags: ['React.js', 'Bootstrap', 'CSS3', 'E-Commerce'],
-    category: 'Full Stack',
-    github: 'https://github.com/shivani-1508444/simhastha-website',
-    demo: 'https://singhasth2028.vercel.app'
-  },
-
-];
-
-const categories = ['All', 'Full Stack', 'Frontend', 'Tools'];
+import { PROJECTS, PROJECT_CATEGORIES } from '../../../data/projectsData';
 
 const Projects = () => {
   const [filter, setFilter] = useState('All');
   const [searchQuery, setSearchQuery] = useState('');
   const query = searchQuery.trim().toLowerCase();
-  const filteredProjects = allProjects.filter(project =>
+  const filteredProjects = PROJECTS.filter((project) =>
     (filter === 'All' || project.category === filter) &&
     (!query ||
       project.title.toLowerCase().includes(query) ||
       project.description.toLowerCase().includes(query) ||
-      project.tags.some(tag => tag.toLowerCase().includes(query)))
+      project.tags.some((tag) => tag.toLowerCase().includes(query)))
   );
 
   return (
@@ -75,20 +21,28 @@ const Projects = () => {
       <div className={styles.container}>
         <motion.div
           className={styles.header}
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
+          transition={{ duration: 0.45 }}
         >
-          <h2 className={styles.title}>Featured <span className="text-gradient">Projects</span></h2>
-          <p className={styles.subtitle}>Directly from my resume — real full-stack web applications and AI-driven platforms.</p>
+          <span className={styles.sectionEyebrow}>Portfolio</span>
+          <h2 className={styles.title}>
+            Featured <span className="text-gradient">Projects</span>
+          </h2>
+          <p className={styles.subtitle}>
+            Deployed full-stack and React.js applications built with the MERN stack.
+          </p>
         </motion.div>
 
         <div className={styles.controls}>
-          <div className={styles.filters}>
-            {categories.map((cat) => (
+          <div className={styles.filters} role="tablist" aria-label="Project categories">
+            {PROJECT_CATEGORIES.map((cat) => (
               <button
                 key={cat}
+                type="button"
+                role="tab"
+                aria-selected={filter === cat}
                 className={`${styles.filterBtn} ${filter === cat ? styles.active : ''}`}
                 onClick={() => setFilter(cat)}
               >
@@ -105,69 +59,92 @@ const Projects = () => {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               className={styles.searchInput}
+              aria-label="Search projects"
             />
           </div>
         </div>
 
         <motion.div layout className={styles.grid}>
-          <AnimatePresence>
+          <AnimatePresence mode="popLayout">
             {filteredProjects.map((project) => (
-              <motion.div
+              <motion.article
                 layout
-                initial={{ opacity: 0, scale: 0.9 }}
-                animate={{ opacity: 1, scale: 1 }}
-                exit={{ opacity: 0, scale: 0.9 }}
-                transition={{ duration: 0.3 }}
+                initial={{ opacity: 0, y: 16 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, scale: 0.96 }}
+                transition={{ duration: 0.25 }}
                 key={project.id}
-                className={styles.cardWrapper}
+                className={styles.card}
               >
-                <div className={styles.card}>
-                  <div className={styles.imageWrapper}>
-                    <img src={project.image} alt={project.title} className={styles.image} onError={(e) => { e.target.src = 'https://via.placeholder.com/600x400'; }} />
-                    <div className={styles.overlay}>
-                      <a href={project.github} target="_blank" rel="noreferrer" className={styles.iconBtn} aria-label="GitHub Repository">
-                        <FiGithub />
-                      </a>
-                      {project.demo && (
-                        <a href={project.demo} target="_blank" rel="noreferrer" className={styles.iconBtn} aria-label="Live Demo">
-                          <FiExternalLink />
-                        </a>
-                      )}
-                      {project.backend && (
-                        <a href={project.backend} target="_blank" rel="noreferrer" className={styles.iconBtn} aria-label="Backend API">
-                          <FiServer />
-                        </a>
-                      )}
-                    </div>
+                <div className={styles.imageWrapper}>
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    className={styles.image}
+                    onError={(e) => {
+                      e.target.src = 'https://via.placeholder.com/600x400';
+                    }}
+                  />
+                </div>
+
+                <div className={styles.content}>
+                  <div className={styles.cardHeader}>
+                    <span className={styles.categoryBadge}>{project.category}</span>
+                    <span className={styles.subtitleBadge}>{project.subtitle}</span>
                   </div>
 
-                  <div className={styles.content}>
-                    <div className={styles.cardHeader}>
-                      <span className={styles.categoryBadge}>{project.category}</span>
-                      <span className={styles.subtitleBadge}>{project.subtitle}</span>
-                    </div>
-                    <h3 className={styles.projectTitle}>{project.title}</h3>
-                    <p className={styles.projectDescription}>{project.description}</p>
+                  <h3 className={styles.projectTitle}>{project.title}</h3>
+                  <p className={styles.projectDescription}>{project.description}</p>
 
-                    {project.features && (
-                      <ul className={styles.featureList} style={{ listStyle: 'none', padding: 0, margin: '0.8rem 0', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
-                        {project.features.map((feat, idx) => (
-                          <li key={idx} style={{ display: 'flex', alignItems: 'flex-start', gap: '0.4rem', marginBottom: '0.3rem' }}>
-                            <FiCheckCircle style={{ color: 'var(--primary)', marginTop: '0.2rem', flexShrink: 0 }} />
-                            <span>{feat}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    )}
-
-                    <div className={styles.tags}>
-                      {project.tags.map(tag => (
-                        <span key={tag} className={styles.tag}>{tag}</span>
+                  {project.features && (
+                    <ul className={styles.featureList}>
+                      {project.features.map((feat, idx) => (
+                        <li key={idx}>
+                          <FiCheckCircle className={styles.featureIcon} />
+                          <span>{feat}</span>
+                        </li>
                       ))}
-                    </div>
+                    </ul>
+                  )}
+
+                  <div className={styles.tags}>
+                    {project.tags.map((tag) => (
+                      <span key={tag} className={styles.tag}>{tag}</span>
+                    ))}
+                  </div>
+
+                  <div className={styles.cardActions}>
+                    {project.demo && (
+                      <a
+                        href={project.demo}
+                        target="_blank"
+                        rel="noreferrer"
+                        className={styles.primaryAction}
+                      >
+                        <FiExternalLink /> Live Demo
+                      </a>
+                    )}
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noreferrer"
+                      className={styles.secondaryAction}
+                    >
+                      <FiGithub /> GitHub
+                    </a>
+                    {project.backend && (
+                      <a
+                        href={project.backend}
+                        target="_blank"
+                        rel="noreferrer"
+                        className={styles.secondaryAction}
+                      >
+                        <FiServer /> API
+                      </a>
+                    )}
                   </div>
                 </div>
-              </motion.div>
+              </motion.article>
             ))}
           </AnimatePresence>
         </motion.div>
@@ -179,7 +156,14 @@ const Projects = () => {
             className={styles.noResults}
           >
             <p>No projects found matching your criteria.</p>
-            <button className={styles.resetBtn} onClick={() => { setSearchQuery(''); setFilter('All'); }}>
+            <button
+              type="button"
+              className={styles.resetBtn}
+              onClick={() => {
+                setSearchQuery('');
+                setFilter('All');
+              }}
+            >
               Reset Filters
             </button>
           </motion.div>
@@ -190,4 +174,3 @@ const Projects = () => {
 };
 
 export default Projects;
-

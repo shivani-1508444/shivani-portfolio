@@ -7,19 +7,16 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "generate:resume": "node scripts/generate-resume.js"
   },
   "dependencies": {
-    "aos": "^2.3.4",
     "axios": "^1.18.0",
     "framer-motion": "^12.40.0",
-    "pdfkit": "^0.20.2",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
     "react-github-calendar": "^5.0.6",
-    "react-icons": "^5.6.0",
-    "react-intersection-observer": "^10.0.3",
-    "react-router-dom": "^7.18.0"
+    "react-icons": "^5.6.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -30,6 +27,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.2",
     "globals": "^17.6.0",
+    "pdfkit": "^0.20.2",
     "vite": "^8.0.12"
   }
 }

@@ -14,7 +14,6 @@ import Certifications from './components/sections/Certifications/Certifications'
 import Services from './components/sections/Services/Services';
 import Testimonials from './components/sections/Testimonials/Testimonials';
 import Contact from './components/sections/Contact/Contact';
-import './styles/global.css';
 
 function App() {
   const [loading, setLoading] = useState(true);

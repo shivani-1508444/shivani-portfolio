@@ -193,17 +193,17 @@ function buildPDF(outputPath) {
 }
 
 async function main() {
-  const publicPath = path.resolve('public/profilo/resume.pdf');
-  const distPath = path.resolve('dist/profilo/resume.pdf');
+  const publicPath = path.resolve('public/resume/resume.pdf');
+  const distPath = path.resolve('dist/resume/resume.pdf');
 
   fs.mkdirSync(path.dirname(publicPath), { recursive: true });
   fs.mkdirSync(path.dirname(distPath), { recursive: true });
 
   await buildPDF(publicPath);
-  console.log('Successfully generated public/profilo/resume.pdf');
+  console.log('Successfully generated public/resume/resume.pdf');
 
   await buildPDF(distPath);
-  console.log('Successfully generated dist/profilo/resume.pdf');
+  console.log('Successfully generated dist/resume/resume.pdf');
 }
 
 main().catch(err => {

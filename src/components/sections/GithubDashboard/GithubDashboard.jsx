@@ -1,11 +1,9 @@
 import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import axios from 'axios';
 import { GitHubCalendar } from 'react-github-calendar';
 import styles from './GithubDashboard.module.css';
 import { FiGithub, FiStar, FiGitBranch, FiBookOpen } from 'react-icons/fi';
-
-const GITHUB_USERNAME = 'shivani-1508444';
+import { GITHUB_USERNAME, fetchGithubPortfolioData } from '../../../services/githubService';
 
 const GithubDashboard = () => {
   const [profile, setProfile] = useState(null);
@@ -13,40 +11,15 @@ const GithubDashboard = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    const fetchGithubData = async () => {
-      try {
-        setLoading(true);
-        // Fetch Profile
-        const profileRes = await axios.get(`https://api.github.com/users/${GITHUB_USERNAME}`);
-        setProfile(profileRes.data);
-
-        // Fetch Repos
-        const reposRes = await axios.get(
-          `https://api.github.com/users/${GITHUB_USERNAME}/repos?sort=updated&per_page=6`
-        );
-        setRepos(reposRes.data);
-      } catch (err) {
-        console.error("Error fetching GitHub data:", err);
-        // Fallback dummy data for demo purposes if API fails
-        setProfile({
-          public_repos: 4,
-          followers: 10,
-          following: 5,
-          avatar_url: '/profilo/profile.jpg',
-          login: GITHUB_USERNAME
-        });
-        setRepos([
-          { id: 1, name: 'RailSmart-AI-Railway-System', description: 'IRCTC-style AI-powered railway booking platform with 9 pages, 11 DB models & Socket.IO', stargazers_count: 5, forks_count: 2, language: 'JavaScript', html_url: 'https://github.com/shivani-1508444/RailSmart-AI-Railway-System' },
-          { id: 2, name: 'smart-resume-analyzer', description: 'Smart Resume Analyzer with ATS score calculation, skill analysis & improvement advice.', stargazers_count: 4, forks_count: 1, language: 'JavaScript', html_url: 'https://github.com/shivani-1508444/smart-resume-analyzer' },
-          { id: 3, name: 'simhastha-website', description: '10-page responsive e-commerce web platform themed around Ujjain Simhastha Mahakumbh.', stargazers_count: 3, forks_count: 1, language: 'JavaScript', html_url: 'https://github.com/shivani-1508444/simhastha-website' },
-          { id: 4, name: 'code-complier', description: 'Multi-language code compilation platform with instant output, OCR & Voice-to-Text.', stargazers_count: 2, forks_count: 1, language: 'JavaScript', html_url: 'https://github.com/shivani-1508444/code-complier' }
-        ]);
-      } finally {
-        setLoading(false);
-      }
+    const loadGithubData = async () => {
+      setLoading(true);
+      const { profile: userProfile, repos: userRepos } = await fetchGithubPortfolioData();
+      setProfile(userProfile);
+      setRepos(userRepos);
+      setLoading(false);
     };
 
-    fetchGithubData();
+    loadGithubData();
   }, []);
 
   return (

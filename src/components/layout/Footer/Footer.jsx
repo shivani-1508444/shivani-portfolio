@@ -11,7 +11,7 @@ const Footer = () => {
               <span className="text-gradient">Shivani Panchal</span>
             </a>
             <p className={styles.tagline}>
-              MERN Stack Developer & Final-Year B.Tech CS Undergrad passionate about building high-performance, user-friendly full-stack web applications.
+              MERN Stack Developer | Full Stack Developer — MERN Stack Intern at GeekTheory and final-year B.Tech CS student with three deployed full-stack & React applications.
             </p>
           </div>
 
@@ -23,7 +23,7 @@ const Footer = () => {
               <li><a href="#projects">Projects</a></li>
               <li><a href="#experience">Education & Journey</a></li>
               <li><a href="#contact">Contact</a></li>
-              <li><a href="/profilo/resume.pdf" target="_blank" rel="noreferrer">View Resume 📄</a></li>
+              <li><a href="/documents/resume/Shivani-Panchal-Resume.pdf" target="_blank" rel="noreferrer">View Resume 📄</a></li>
             </ul>
           </div>
 

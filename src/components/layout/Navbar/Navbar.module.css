@@ -38,16 +38,22 @@
 
 .navLinks {
   display: flex;
-  gap: 2rem;
+  gap: 1.65rem;
   align-items: center;
 }
 
 .link {
   font-family: var(--font-body);
   font-weight: 500;
-  font-size: 1rem;
+  font-size: 0.95rem;
+  color: var(--color-text);
   position: relative;
   transition: color var(--transition-normal);
+}
+
+.link:hover,
+.link.active {
+  color: var(--color-primary);
 }
 
 .link::after {
@@ -61,7 +67,8 @@
   transition: width var(--transition-normal);
 }
 
-.link:hover::after {
+.link:hover::after,
+.link.active::after {
   width: 100%;
 }
 
@@ -87,7 +94,7 @@
   color: var(--color-text);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 960px) {
   .mobileToggle {
     display: block;
   }

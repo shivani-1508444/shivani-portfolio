@@ -1,19 +1,7 @@
 import { motion } from 'framer-motion';
 import styles from './Testimonials.module.css';
 import { FaQuoteLeft } from 'react-icons/fa';
-
-const feedbackCards = [
-  {
-    id: 1,
-    title: 'Team Feedback',
-    text: 'Shivani quickly picked up new React concepts and contributed to building a polished project site. Her positive attitude and attention to detail made her a valuable teammate.'
-  },
-  {
-    id: 2,
-    title: 'Project Collaboration',
-    text: 'Her willingness to learn and support the team helped us move faster. Shivani delivered thoughtful UI work and kept the development process smooth.'
-  }
-];
+import { TESTIMONIALS } from '../../../data/testimonialsData';
 
 const Testimonials = () => {
   return (
@@ -31,7 +19,7 @@ const Testimonials = () => {
         </motion.div>
 
         <div className={styles.cardGrid}>
-          {feedbackCards.map((card) => (
+          {TESTIMONIALS.map((card) => (
             <motion.div
               key={card.id}
               className={styles.testimonialCard}
